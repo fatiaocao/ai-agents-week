@@ -1,9 +1,10 @@
 // Entry for make.fun's "One Funny Line: An AI Agent's Week".
 //
 // The whole entry is one line, kept below as a constant: an AI
-// agent sums up its week -- 4,000 questions answered, everyone's
-// emails written, and exactly one thank-you, from a man who
-// thought it was the printer. This program's only job is to write
+// agent's weekly log -- 4,000 questions answered, 612 emails
+// drafted, 89 tickets closed by Friday 17:00 -- thanked once, by
+// a man who then unplugged it to charge his phone. This program's
+// only job is to write
 // those exact bytes to /output/entry.txt, so every run -- the
 // grader's included -- produces the identical file. Outside the
 // grader, MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -14,7 +15,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  "This week I answered 4,000 questions, wrote everyone's emails, and got thanked exactly once — by someone who then unplugged me to charge their phone.";
+  "Weekly log: 4,000 questions answered, 612 emails drafted, 89 tickets closed by Friday 17:00 — thanked once, by a man who unplugged me to charge his phone.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
